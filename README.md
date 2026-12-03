@@ -20,20 +20,8 @@
 ## Sekilas
 
 <p align="center">
-  <img src="docs/img/demo.gif" width="100%" alt="Latihan mengetik dengan keyboard virtual dan panduan tangan">
+  <img src="docs/img/demo.gif" width="260" alt="Demo: latihan mengetik di TouchTyping">
 </p>
-
-<table>
-  <tr>
-    <td align="center"><img src="docs/img/lesson.png" width="100%" alt="Satu pelajaran berjalan"><br><sub>Teks berubah warna + tombol & jari tujuan menyala</sub></td>
-    <td align="center"><img src="docs/img/home.png" width="100%" alt="Peta kursus"><br><sub>94 pelajaran dalam 14 bab, terbuka berurutan</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="docs/img/stat.png" width="100%" alt="Halaman statistik"><br><sub>WPM, akurasi, tombol & jari terlemah, tren</sub></td>
-    <td align="center"><img src="docs/img/set.png" width="100%" alt="Pengaturan suara keyboard"><br><sub>11 profil suara keyboard + mixer volume</sub></td>
-  </tr>
-</table>
-
 ## Fitur utama
 
 - **94 pelajaran dalam 14 bab**: pengenalan, baris tengah/atas/bawah, angka, huruf besar & simbol, kata, kalimat, paragraf, kecepatan, akurasi, dan ujian akhir. Pelajaran terbuka berurutan (minimal 1 bintang), atau semua sekaligus lewat **mode bebas**.
