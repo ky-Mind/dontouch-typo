@@ -13,6 +13,7 @@
   <img src="https://img.shields.io/badge/Web%20Audio%20API-FF5722?logo=javascript&logoColor=white" alt="Web Audio API">
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python (tools)">
   <img src="https://img.shields.io/badge/Cloudflare%20Workers-F38020?logo=cloudflare&logoColor=white" alt="Cloudflare Workers">
+  <img src="https://img.shields.io/badge/lisensi-MIT-5c8a45" alt="MIT">
 </p>
 
 **TouchTyping** adalah web app belajar mengetik sepuluh jari dalam bahasa Indonesia. Kurikulum bertingkat dari mengenal baris tengah sampai paragraf panjang, lengkap dengan panduan tangan, suara keyboard mekanis, tutor suara, dan statistik yang memberi saran latihan. Situs statis murni (tanpa bundler), di-deploy ke Cloudflare Workers.
@@ -84,3 +85,7 @@ Profil rekaman dipotong dari video YouTube "ASMR Typing on a Honeycomb Keyboard"
 ---
 
 <p align="center"><sub>Dibuat oleh <a href="https://github.com/ky-Mind">ky-Mind</a> · <a href="https://kymind.web.id">kymind.web.id</a></sub></p>
+
+## Lisensi
+
+Dirilis di bawah lisensi [MIT](LICENSE) © 2026 ky-Mind. Bebas dipakai, diubah, dan disebarkan selama tetap menyertakan pemberitahuan hak cipta ini.
